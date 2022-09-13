@@ -1,1 +1,0 @@
-This is our **Welcome Page** showcasing our Motto
