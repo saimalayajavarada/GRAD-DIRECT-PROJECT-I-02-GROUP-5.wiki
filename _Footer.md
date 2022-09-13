@@ -1,1 +1,1 @@
-This is our **Abstarct Page** showcasing our Motto
+This is our **Welcome Page** showcasing our Motto
