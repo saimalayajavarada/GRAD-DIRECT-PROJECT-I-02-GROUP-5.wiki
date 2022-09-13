@@ -1,12 +1,8 @@
+ #  ****Face Detection And Recognition Using Criminal Identification****
 
-
-
-                                 # ****Face Detection And Recognition Using Criminal Identification****
-
-
-                                             ## Teammates
-                                              * Jessica Merugu
-                                              * Sai Malayaja Varada
-                                              * Shaik Zabeen
-                                              * Bhavishya Yarapathineni
-                                              * Prasanna
+ ## Teammates - 05
+   * Jessica Merugu
+   * Sai Malayaja Varada
+   * Shaik Zabeen
+   * Bhavishya Yarapathineni
+   * Prasanna                                     
