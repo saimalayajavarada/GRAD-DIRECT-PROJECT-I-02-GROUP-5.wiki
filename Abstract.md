@@ -1,4 +1,4 @@
-# Abstract
+# Abstract  💯 👯
 
 ![](https://public3d.se/wp-content/uploads/2019/12/artistic-powerpoint-template-for-book-arts-for-finearts-ppt-backgrounds-then-artistic-powerpoint-template.jpg)
 
