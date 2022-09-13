@@ -1,1 +1,1 @@
-This is the Project Title
+This is our **Welcome Page** showcasing our Motto
