@@ -1,1 +1,0 @@
-*Arent you ***Excited*** for our Android App!!*
