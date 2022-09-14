@@ -1,6 +1,7 @@
- ### ****Face Detection And Recognition Using Criminal Identification**** 👀👮‍♀️ 
+ ### <ins> Face Detection And Recognition Using Criminal Identification 👀👮‍♀️ </ins>
 
-![](https://st3.depositphotos.com/2924751/16089/i/950/depositphotos_160897662-stock-photo-face-detection-and-recognition-of.jpg)
+<img align="right" alt="coding" width="400" src="https://st3.depositphotos.com/2924751/16089/i/950/depositphotos_160897662-stock-photo-face-detection-and-recognition-of.jpg">
+
  #### Teammates - 05
    * Jessica Merugu- Developer   
    * Sai Malayaja Varada -Quality assurance tester
