@@ -1,4 +1,6 @@
- #### Teammates - 05
+ 
+
+#### Teammates - 05
    * Jessica Merugu- Developer   
    * Sai Malayaja Varada -Quality assurance tester
    * Shaik Zabheen- Web application developer     
@@ -13,9 +15,9 @@ This article is about face detection for criminal detection. For face recognitio
 
 Face detection is a computer technique that recognizes human faces in digital images and is utilized in many different applications. The psychological procedure through which people find and focus on faces in a visual context is known as face detection.
 
-<img align="right" alt="coding" width="400" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Face_detection.jpg/220px-Face_detection.jpg">
+<img align="right" alt="coding" width="220"  height="200" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Face_detection.jpg/220px-Face_detection.jpg">
 
-Definition and related algorithms
+##### <ins> Definition and related algorithms </ins>
 
 Face detection can be regarded as a specific case of [object-class detection](https://en.wikipedia.org/wiki/Object-class_detection). In object-class detection, the task is to find the locations and sizes of all objects in an image that belongs to a given class. Examples include upper torsos, pedestrians, and cars. Face detection simply answers two questions, 1. are there any human faces in the collected images or video? 2. where is the location?
 
