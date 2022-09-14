@@ -1,1 +1,0 @@
-*Welcome to **Android Project Page***
