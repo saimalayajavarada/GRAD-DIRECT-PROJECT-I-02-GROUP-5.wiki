@@ -1,5 +1,6 @@
 
 Face Recognition in simple words means identifying and recognizing an individual on the basis of pictures of their face. Face Recognition is a broader term which basically involves two tasks-
+
 l) Face Verification: To verify if the person is the same as the one in the given dataset.
 2) Face Identification: To identify who the person is.
 
