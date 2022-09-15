@@ -1,4 +1,5 @@
 FACE RECOGNITION APPROACH
+
 To make a reliable facial recognition system various technique need to be implemented one after the other for detection, creating embeddings and recognition.
 
 A. Multi-task Cascaded Convolutional Networks(MTCNN)
@@ -7,16 +8,16 @@ MTCNN is based on [15], it presents a method for facial detection and alignment 
 B. FaceNet
 FaceNet [16] was presented in 2015 by a team of researchers from Google. The recognition, verification and clustering task for face identification was dealt with  uniquely. FaceNet employs neural networks and  a  “triple loss function” to achieve highly accurate results. The input given to the model is the detected face and the output is a  face embedding which is a vector containing 128 elements which represent unique features in this face. The deep CNN used is trained using a triplet loss function. It is based on the concept that feature vectors of identical faces will be more similar than of different faces. After the embeddings have been made simple machine learning techniques like k-NN, SVM can be used for identification.
 
-1)Triplet Loss: A triplet loss function  defines  two images of the same person(which contains one anchor) that should be more similar than images of a different person. This means the L2 distances of embeddings between the anchor and positive image is less than that of anchor and negative image.
+ 1)Triplet Loss: A triplet loss function  defines  two images of the same person(which contains one anchor) that should be more similar than images of a different person. This means the L2 distances of embeddings between the anchor and positive image is less than that of anchor and negative image.
 
-2) Training of CNN model: The CNN model is trained using “Stochastic Gradient descent” which aids optimisation of the triplet loss function. AdaGrant is used for learning  rates of every CNN layer. A ReLU activation function is used. FaceNet CNN architecture contains namely  two models as follows.
-a) Zeiler and Fergus Model
-b) Inception Model
+ 2)Training of CNN model: The CNN model is trained using “Stochastic Gradient descent” which aids optimisation of the triplet loss function. AdaGrant is used for learning  rates of every CNN layer. A ReLU activation function is used. FaceNet CNN architecture contains namely  two models as follows.
+ a) Zeiler and Fergus Model
+ b) Inception Model
 
-3) Evaluation of FaceNet:
-•	For correct classification- True accepts
+ 3)Evaluation of FaceNet:
+• For correct classification- True accepts
 TA(d) = {(i,j) C Psame, with D(xi,xj ) ≤ d	
-•	For incorrect classification – False accepts
+• For incorrect classification – False accepts
 TA(d) = {(i,j) C Pdiff, with D(xi,xj ) ≤ d.
 
 IMPLEMENTATION OF THE CRIMINAL IDENTIFICATION SYSTEM
