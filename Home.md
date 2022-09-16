@@ -4,7 +4,7 @@ Welcome to the GRAD-DIRECT-PROJECT-I-02-GROUP-5 wiki!
 
 
 #### Teammates - 05
-   * Jessica Merugu- Developer   
+   * Jessica Merugu- Developer (Team Lead)  
    * Sai Malayaja Varada -Quality assurance tester
    * Shaik Zabheen- Web application developer     
    * Bhavishya Yarapathineni- Cloud developer  
