@@ -1,5 +1,10 @@
 # Process
-![733fa96dfc94fdfc959c8eb0a6d24d88](https://user-images.githubusercontent.com/98067220/190879781-bc43fdae-a81a-4575-b084-1a8e6595d044.jpg)
+***
+
+
+<img src="https://i.pinimg.com/originals/73/3f/a9/733fa96dfc94fdfc959c8eb0a6d24d88.jpg" width="500" height="300" />
+
+***
 
 
 * Input image specification
