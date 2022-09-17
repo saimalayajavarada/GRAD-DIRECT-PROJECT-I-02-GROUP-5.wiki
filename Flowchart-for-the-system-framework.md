@@ -1,5 +1,6 @@
 
-![Picture1](https://user-images.githubusercontent.com/98067220/190879474-f3d33f4a-bee3-4e59-b3af-65f276d0a0de.png)
+![Picture1](https://user-images.githubusercontent.com/98067220/190879553-fa87c26d-875f-4083-b436-ace14a681ac0.png)
+
 
 
 * The facial image acquisition procedure which is creates low-quality face images. This occurs because imaging situations like illumination, occlusion, or noise can change among the pictures.
