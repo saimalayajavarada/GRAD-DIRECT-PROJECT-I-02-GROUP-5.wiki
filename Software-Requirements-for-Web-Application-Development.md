@@ -4,12 +4,13 @@
 
 ***
 
-
+# **Software Installations**
 * Download latest version of python from the chrome
 * As well the Pycharm IDE :
 PyCharm is one of the most popular Python IDEs.Available as a cross-platform application and compatible with Linux, macOS, and Windows platforms.
 PyCharm is a dedicated Python Integrated Development Environment (IDE) providing a wide range of essential tools for Python developers, tightly integrated to create a convenient environment for productive Python, web, and data science development.
-* Start with a project in PyCharm﻿ :
+***************************************************
+**Start with a project in PyCharm﻿ :**
 Everything you do in PyCharm, you do within the context of a project. It serves as a basis for coding assistance, bulk refactoring, coding style consistency, and so on. You have three options to start working on a project inside the IDE:
 
 [Open an existing project](https://www.jetbrains.com/help/pycharm/quick-start-guide.html#open-project)
