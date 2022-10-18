@@ -1,3 +1,4 @@
+<div align="center">
  Welcome to the GRAD DIRECT PROJECT I 02 GROUP 5 wiki!
 
 ## <ins>FACE DETECTION AND RECOGNITION USING CRIMINAL IDENTIFICATION</ins>
@@ -9,3 +10,4 @@
    * Shaik Zabheen- Web application developer     
    * Bhavishya Yarapathineni- Cloud developer  
    * Prasanna konakanchi- Android application developer
+<div/>
