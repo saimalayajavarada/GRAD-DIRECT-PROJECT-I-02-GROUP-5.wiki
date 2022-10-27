@@ -1,4 +1,26 @@
 # For this week, we have created the authority and user registration pages with backend database connection
+**Authority :**
+
+<img align="center" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198189883-93bcef73-1d8d-4b92-bfd4-7cf66d9bebf3.png">
+<img align="left" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198190271-f7cb3b7f-28f8-419f-942d-03eceec931b0.png">
+<img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198191175-b4e3a98d-5595-416c-b3df-ec1b4f72af2c.png">
+
+
+***
+
+
+
+**User :**
+
+<img align="center" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198190539-f61d3817-e230-4e10-9363-cf2703989d23.png">
+<img align="left" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198190671-2cc027a6-298c-4277-834e-9d4add0def4b.png">
+<img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/98067220/198191601-ec6f9379-408f-4127-9947-10daaf87fa64.png">
+
+***
+
+**Database Establishment :**
+
+<img align="center" alt="coding" height="200" width="400" src="https://user-images.githubusercontent.com/98067220/198191864-02ad8e70-bc76-4ab1-80e8-0c0a819069de.png">
 
 ### Steps followed to do:
 ### Created the authority.html, authority_reg.html, user.html, user_reg.html, index.html, header.html files under template folder in Pycharm.
