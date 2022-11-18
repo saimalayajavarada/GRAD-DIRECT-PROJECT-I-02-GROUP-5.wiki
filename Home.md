@@ -6,9 +6,8 @@
 
 
 #### Teammates - 05
-   * Jessica Salome Merugu- Developer (Team Lead)  
+   * Jessica Salome Merugu- Web application Developer   
    * Sai Malayaja Varada -Quality assurance tester
-   * Shaik Zabheen- Web application developer     
+   * Shaik Zabheen-User developer     
    * Bhavishya Yarapathineni- Cloud developer  
-   * Prasanna konakanchi- Android application developer
 <div/>
