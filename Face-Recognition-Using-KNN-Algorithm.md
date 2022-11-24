@@ -16,6 +16,7 @@ KNN Algorithm has two phases :
 ![image](https://user-images.githubusercontent.com/98067220/203722797-d04e8bb8-6de3-4b11-9cd5-4e55effb7ec1.png)
 ### Euclidean Distance Formula
 * To find the distance between the test instance and all the instances in the dataset.
-![image](https://user-images.githubusercontent.com/98067220/203722911-61fb3d42-124a-4e82-aed5-33b1b1aa3eda.png)
+<img align="center" alt="coding" width="400" src="https://user-images.githubusercontent.com/98067220/203722911-61fb3d42-124a-4e82-aed5-33b1b1aa3eda.png">
+
 
  
