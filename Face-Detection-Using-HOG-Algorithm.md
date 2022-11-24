@@ -1,6 +1,6 @@
 ### HOG Algorithm
 
-* HOG stands for Histogram of Oriented Gradients. Distribution of intensity gradients will define the appearance and shape of objects. This hog is a feature descriptors used for processing, simplifying the image. 
+* HOG stands for Histogram of Oriented Gradients. Distribution of intensity gradients will define the appearance and shape of objects. This hog is a feature descriptors used for processing, simplifying the image. It has two phases.
 ### Steps Followed
 * In PyCharm, we created a python file named Face_detection.py
 * Open the command prompt and install the given packages - dlib, numpy, pillow.  Also libraries - face_recognition, openvc python(pip install opencv python == 4.4.0.40)
@@ -11,7 +11,7 @@
 ### Importing Open cv python 
 ![image](https://user-images.githubusercontent.com/98067220/203713772-52f03f75-166d-4a9c-b796-ae3786ca39d8.png)
 * Downloaded any image from Google and renamed the file name as "test1" and saved. Uploaded the image under CIS folder.(test1.jpg)
-* Run the Face_Detection.py file , Face detection is done by cv2(open cv) and face_recognition libraries which we have imported. The face will be detected in a red square box.
+* **Phase 1 :** Run the Face_Detection.py file , Face detection is done by cv2(open cv) and face_recognition libraries which we have imported. The face will be detected in a red square box. 
 * Explanation for program:
 1. face_detect() is function call
 2. cv2.imread() is used to read the image
@@ -27,7 +27,8 @@ OpenCV-Python is a library of Python bindings designed to solve computer vision 
 * color: It is the color of border line of rectangle to be drawn. For BGR, we pass a tuple. eg: (255, 0, 0) for blue color.
 * thickness: It is the thickness of the rectangle border line in px. Thickness of -1 px will fill the rectangle shape by the specified color.
 * Return Value: It returns an image.
-* Finally, after drawing these rectangles on screen we call cv2's imshow() method to display what was drawn while waiting for user input via keyboard press before destroying all windows with cv2's destroyAllWindows() method
+
+**Phase 2 :** Finally after detecting the face, the detected face is converted into pixels.
 ### Flowchart On Face Detection
 ----------------------------------------------------------------
 <img width="957" alt="Flow Chat" src="https://user-images.githubusercontent.com/98067220/203716757-a880f44e-d375-4b0d-ad09-8a9a274894d6.png">
