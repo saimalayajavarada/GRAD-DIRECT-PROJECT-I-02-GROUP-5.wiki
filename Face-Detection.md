@@ -1,6 +1,9 @@
-### Steps followed
-* In PyCharm, created an python file named Face_detection.py
-* Open the command prompt and install the given packages - dlib,numpy,pillow.  Also libraries -face_recognition, openvc python(pip install opencv python == 4.4.0.40)
+### HOG Algorithm
+
+* HOG stands for Histogram of Oriented Gradients. Distribution of intensity gradients will define the appearance and shape of objects. This hog is a feature descriptors used for processing, simplifying the image. 
+### Steps Followed
+* In PyCharm, we created a python file named Face_detection.py
+* Open the command prompt and install the given packages - dlib, numpy, pillow.  Also libraries - face_recognition, openvc python(pip install opencv python == 4.4.0.40)
 ### Importing dlib 
 ![image](https://user-images.githubusercontent.com/98067220/203713176-4a655813-a652-4777-a6ab-988d4ceb68e1.png)
 ### Importing Face_recognition, pillow, numpy 
