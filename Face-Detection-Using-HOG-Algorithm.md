@@ -28,7 +28,7 @@ OpenCV-Python is a library of Python bindings designed to solve computer vision 
 * thickness: It is the thickness of the rectangle border line in px. Thickness of -1 px will fill the rectangle shape by the specified color.
 * Return Value: It returns an image.
 
-**Phase 2 :** Finally after detecting the face, the detected face is converted into pixels.
+**Phase 2 :** Finally after detecting the face, the captured area of the image is converted into pixels and stored in the x coordinate. The y coordinate will contain the all the details of the person.
 ### Flowchart On Face Detection
 ----------------------------------------------------------------
 <img width="957" alt="Flow Chat" src="https://user-images.githubusercontent.com/98067220/203716757-a880f44e-d375-4b0d-ad09-8a9a274894d6.png">
