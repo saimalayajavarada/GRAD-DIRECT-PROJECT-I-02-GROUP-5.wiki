@@ -1,6 +1,6 @@
-### Authority Home Page
-![image](https://user-images.githubusercontent.com/98067220/203697562-2e472822-6613-4d55-aa94-1cafb785a064.png)
-### HTML Page of Authority Home Page
+### Authority Login Page
+![image](https://user-images.githubusercontent.com/98067220/203698619-657c862a-23ca-4175-89c6-c7020a9e691e.png)
+### HTML Page of Authority Login Page
 ![image](https://user-images.githubusercontent.com/98067220/203697651-ed913b67-f9c6-4c30-87e9-4e332f9cb08d.png)
 ### Criminal details creation page with backend connected to MySQL Workbench to store criminal details
 ![image](https://user-images.githubusercontent.com/98067220/203697772-4cb95ad3-341b-45b5-9fa4-35cc280f163c.png)
