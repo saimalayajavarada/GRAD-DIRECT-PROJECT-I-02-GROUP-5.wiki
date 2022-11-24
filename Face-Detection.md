@@ -30,6 +30,6 @@ OpenCV-Python is a library of Python bindings designed to solve computer vision 
 ![image](https://user-images.githubusercontent.com/98067220/203715775-b677fe01-a587-46be-8ddd-7c8a3d5d2832.png)
 ### Result Of A Detected Face
 ---------------------------------------------------------------
-![image](https://user-images.githubusercontent.com/98067220/203715958-5c8d7c7e-e53f-46b3-aaf0-0171428a4bc2.png)
+<img align="center" alt="coding" width="400" src="https://user-images.githubusercontent.com/98067220/203715958-5c8d7c7e-e53f-46b3-aaf0-0171428a4bc2.png">
 
 
