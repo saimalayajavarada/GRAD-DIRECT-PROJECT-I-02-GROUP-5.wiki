@@ -1,1 +1,15 @@
-cd
+### Authority Home Page
+![image](https://user-images.githubusercontent.com/98067220/203697562-2e472822-6613-4d55-aa94-1cafb785a064.png)
+### HTML Page of Authority Home Page
+![image](https://user-images.githubusercontent.com/98067220/203697651-ed913b67-f9c6-4c30-87e9-4e332f9cb08d.png)
+### Criminal details creation page with backend connected to MySQL Workbench to store criminal details
+![image](https://user-images.githubusercontent.com/98067220/203697772-4cb95ad3-341b-45b5-9fa4-35cc280f163c.png)
+### HTML Page on backend for the Criminal details form
+![image](https://user-images.githubusercontent.com/98067220/203697897-b96dee02-b68b-4da6-b6d9-4d379b026c6c.png)
+### Data into criminal details table typically modelled into rows and columns
+![image](https://user-images.githubusercontent.com/98067220/203698303-2c8ad158-d7fb-421d-9d68-ef54eb79fc48.png)
+
+
+
+
+
