@@ -25,6 +25,10 @@ OpenCV-Python is a library of Python bindings designed to solve computer vision 
 * thickness: It is the thickness of the rectangle border line in px. Thickness of -1 px will fill the rectangle shape by the specified color.
 * Return Value: It returns an image.
 * Finally, after drawing these rectangles on screen we call cv2's imshow() method to display what was drawn while waiting for user input via keyboard press before destroying all windows with cv2's destroyAllWindows() method
+### Flowchart On Face Detection
+----------------------------------------------------------------
+<img width="957" alt="Flow Chat" src="https://user-images.githubusercontent.com/98067220/203716757-a880f44e-d375-4b0d-ad09-8a9a274894d6.png">
+
 ### Python Code For Face Detection
 ---------------------------------------------------------------
 ![image](https://user-images.githubusercontent.com/98067220/203715775-b677fe01-a587-46be-8ddd-7c8a3d5d2832.png)
