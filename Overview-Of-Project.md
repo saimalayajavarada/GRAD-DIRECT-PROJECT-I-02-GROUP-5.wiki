@@ -11,8 +11,7 @@ Face detection is a computer technique that recognizes human faces in digital im
 # Required Steps
 
 For face recognition, we should use an image with dimensions of at least 480x360 pixels. For ML Kit to accurately detect faces, input images must contain faces represented by sufficient pixel data. Generally, each face we want to detect in an image should be at least 100x100 pixels. If we want to detect the contours of faces, ML Kit requires higher resolution input: each face should be at least 200x200 pixels.
-If we detect faces in a real-time application, you might also want to consider the overall dimensions of the input images. Smaller images can be processed faster, so to reduce latency, capture images at lower resolutions, but keep in mind the above accuracy requirements and ensure that the subject's face occupies as much of the image as possible. In this project, we can implement an android studio application with the help of android studio and also a web application.
-
+If we detect faces in a real-time application, you might also want to consider the overall dimensions of the input images. Smaller images can be processed faster, so to reduce latency, capture images at lower resolutions, but keep in mind the above accuracy requirements and ensure that the subject's face occupies as much of the image as possible. In this project, we can implement an web application with the help of PyCharm.
 
 
 
