@@ -13,11 +13,12 @@ Neighbors-based classification is a type of instance-based learning or non-gener
 
 The basic nearest neighbors classification uses uniform weights: that is, the value assigned to a query point is computed from a simple majority vote of the nearest neighbors. Under some circumstances, it is better to weight the neighbors such that nearer neighbors contribute more to the fit. This can be accomplished through the weights keyword. The default value, weights = 'uniform', assigns uniform weights to each neighbor. weights = 'distance' assigns weights proportional to the inverse of the distance from the query point. Alternatively, a user-defined function of the distance can be supplied to compute the weights.
 
-https://scikit-learn.org/stable/auto_examples/neighbors/plot_classification.html
+![image](https://scikit-learn.org/stable/_images/sphx_glr_plot_classification_001.png)
+![image](https://scikit-learn.org/stable/_images/sphx_glr_plot_classification_002.png)
 
 ## Nearest Neighbors Regression
 Neighbors-based regression can be used in cases where the data labels are continuous rather than discrete variables. The label assigned to a query point is computed based on the mean of the labels of its nearest neighbors.
 
 The basic nearest neighbors regression uses uniform weights: that is, each point in the local neighborhood contributes uniformly to the classification of a query point. Under some circumstances, it can be advantageous to weight points such that nearby points contribute more to the regression than faraway points. This can be accomplished through the weights keyword. The default value, weights = 'uniform', assigns equal weights to all points. weights = 'distance' assigns weights proportional to the inverse of the distance from the query point. Alternatively, a user-defined function of the distance can be supplied, which will be used to compute the weights.
 
-https://scikit-learn.org/stable/_images/sphx_glr_plot_regression_001.png
+![image](https://scikit-learn.org/stable/_images/sphx_glr_plot_regression_001.png)
