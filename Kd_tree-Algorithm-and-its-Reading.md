@@ -1,14 +1,13 @@
-What is a K-Dimensional Tree?
+**What is a K-Dimensional Tree?**
 A K-Dimensional Tree (also known as K-D Tree) is a space-partitioning data structure for organizing points in a K-Dimensional space. This data structure acts similar to a binary search tree with each node representing data in the multi dimensional space.
 
-Why use a K-Dimensional Tree?
+**Why use a K-Dimensional Tree?**
 The K-Dimensional Tree was first developed in 1975 by Jon Bentley. The purpose of the tree was to store spatial data with the goal of accomplishing:
 
 Nearest neighbor search.
 Range queries.
 Fast look-up.
 K-D Trees are capable of guaranteeing a Log2(n) depth, where n is the number of points in the set.
-
 Since this data structure takes place in a multi-dimensional space, this data structure is incredibly useful right now. Some modern applications of a K-D Tree could range from astrophysical simulation to computer graphics to even data compression. Thanks to being similar in performance to a Binary Search Tree, this data structure also works exceedingly fast.
 
 How it works
@@ -64,9 +63,11 @@ Finally, we can delete the minimum point in the K-D Tree as it is no longer need
 
 Find minimum
 
-The concepts of searching for the minimum value in a K-Dimensional Tree is similar to that of a Binary Search Tree. We continue to iterate to the left subtree until we reach the minimum point.
+The concepts of searching for the minimum value in a K-Dimensional Tree is similar to that of a Binary Search Tree. We continue to iterate to the left subtree until we reach the minimum point. Suppose we are trying to find the minimum point in the above K-D Tree.
+We would recursively iterate left until we reached the smallest point in the Tree. It may not be on the deepest level, but it contains the smallest point on the kth dimensional plane. Here below are the reading of Kd Tree Algorithm
+
+![image](https://user-images.githubusercontent.com/98067220/232661731-33aa8b4b-961e-402d-9d7a-90c6b3569c05.png)
+
+![image](https://user-images.githubusercontent.com/98067220/232661808-a63e9e66-97b4-4ccd-9895-cfd4c560ab25.png)
 
 
-Suppose we are trying to find the minimum point in the above K-D Tree.
-
-We would recursively iterate left until we reached the smallest point in the Tree. It may not be on the deepest level, but it contains the smallest point on the kth dimensional plane.
